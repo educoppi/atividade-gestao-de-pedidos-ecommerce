@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 async function adicionarMouse(page) {
   await page.goto('/');
-  await page.getByRole('button', { name: 'Adicionar Mouse sem Fio ao carrinho' }).click();
+  await page.getByRole('button', { name: 'Adicionar ao carrinho (Mouse sem Fio)' }).click();
 }
 
 async function irParaCheckout(page) {

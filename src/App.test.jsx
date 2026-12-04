@@ -17,7 +17,7 @@ describe('App', () => {
     abrir('/');
 
     await usuario.click(
-      await screen.findByRole('button', { name: 'Adicionar Mouse sem Fio ao carrinho' }),
+      await screen.findByRole('button', { name: 'Adicionar ao carrinho (Mouse sem Fio)' }),
     );
     await usuario.click(screen.getByRole('link', { name: /^carrinho/i }));
 

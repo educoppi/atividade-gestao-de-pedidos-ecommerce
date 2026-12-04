@@ -29,9 +29,9 @@ export function ProductCard({ produto, onAdicionar }) {
         className="mt-auto"
         disabled={produto.estoque <= 0}
         onClick={() => onAdicionar(produto)}
-        aria-label={`Adicionar ${produto.nome} ao carrinho`}
       >
-        Adicionar ao carrinho
+        {/* o nome do produto fica só para leitores de tela; o texto visível continua contido no nome acessível (WCAG 2.5.3) */}
+        Adicionar ao carrinho<span className="sr-only"> ({produto.nome})</span>
       </Button>
     </Card>
   );
