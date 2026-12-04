@@ -21,13 +21,13 @@ describe('ProductCard', () => {
     renderizarCartao({ onAdicionar });
 
     expect(screen.getByRole('img', { name: 'Ilustração: Mouse' })).toBeInTheDocument();
-    await userEvent.click(screen.getByRole('button', { name: 'Adicionar Mouse ao carrinho' }));
+    await userEvent.click(screen.getByRole('button', { name: 'Adicionar ao carrinho (Mouse)' }));
     expect(onAdicionar).toHaveBeenCalledWith(produto);
   });
 
   it('desabilita o botão quando está esgotado', () => {
     renderizarCartao({ produto: { ...produto, estoque: 0 } });
-    expect(screen.getByRole('button', { name: 'Adicionar Mouse ao carrinho' })).toBeDisabled();
+    expect(screen.getByRole('button', { name: 'Adicionar ao carrinho (Mouse)' })).toBeDisabled();
     expect(screen.getByText('Esgotado')).toBeInTheDocument();
   });
 });
