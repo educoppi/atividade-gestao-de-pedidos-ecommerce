@@ -76,6 +76,8 @@ os quatro últimos dígitos são enviados.
 - **Componentes:** `ProductCard`, `FormField`, `ConfirmDialog` e integração do `App`.
 - **Ponta a ponta:** compra por Pix, cartão recusado, boleto e cancelamento, persistência do
   carrinho, filtros, CRUD de produto, cadastro de cliente, 404 e menu no celular.
+- **Acessibilidade:** auditoria com axe-core em 11 telas, em 375 px e 1280 px, que falha se houver
+  violação das regras WCAG 2.1 A/AA.
 
 O workflow `ci.yml` executa lint, formatação, testes, build e fluxos ponta a ponta.
 

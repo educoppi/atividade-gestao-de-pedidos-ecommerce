@@ -10,7 +10,7 @@ pagamento simulado e acompanhamento de pedidos.
 ## Tecnologias
 
 React 19, React Router, Context API, Tailwind CSS 4, Vite, Vitest, React Testing Library,
-Playwright, ESLint, Prettier e GitHub Actions.
+Playwright, axe-core, ESLint, Prettier e GitHub Actions.
 
 ## Instalação
 
@@ -27,16 +27,16 @@ Abra `http://localhost:5173`.
 
 ## Scripts NPM
 
-| Script                 | O que faz                                  |
-| ---------------------- | ------------------------------------------ |
-| `npm run dev`          | Servidor de desenvolvimento                |
-| `npm run build`        | Gera a versão de produção em `dist/`       |
-| `npm run preview`      | Serve a versão de produção localmente      |
-| `npm run lint`         | Análise estática com ESLint                |
-| `npm run format`       | Formata o código com Prettier              |
-| `npm run format:check` | Confere a formatação                       |
-| `npm test`             | Testes unitários e de componentes (Vitest) |
-| `npm run test:e2e`     | Testes de fluxo ponta a ponta (Playwright) |
+| Script                 | O que faz                                         |
+| ---------------------- | ------------------------------------------------- |
+| `npm run dev`          | Servidor de desenvolvimento                       |
+| `npm run build`        | Gera a versão de produção em `dist/`              |
+| `npm run preview`      | Serve a versão de produção localmente             |
+| `npm run lint`         | Análise estática com ESLint                       |
+| `npm run format`       | Formata o código com Prettier                     |
+| `npm run format:check` | Confere a formatação                              |
+| `npm test`             | Testes unitários e de componentes (Vitest)        |
+| `npm run test:e2e`     | Fluxos ponta a ponta e auditoria axe (Playwright) |
 
 Antes do primeiro `test:e2e`, instale o navegador: `npx playwright install chromium`.
 
@@ -50,7 +50,7 @@ src/
   pages/        uma página por rota
   services/     acesso à API e API simulada
   utils/        validações, máscaras, formatação e regras do carrinho
-tests/e2e/      fluxos ponta a ponta
+tests/e2e/      fluxos ponta a ponta e auditoria de acessibilidade
 docs/           manual do usuário e relatórios
 ```
 
