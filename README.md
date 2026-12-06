@@ -3,9 +3,10 @@
 Interface web em React para cadastro de produtos e clientes, catálogo, carrinho, checkout com
 pagamento simulado e acompanhamento de pedidos.
 
-**Aplicação publicada:** _ainda não publicada_. Após habilitar o GitHub Pages (veja
-[Deploy](#deploy)), o endereço será
-`https://educoppi.github.io/atividade-gestao-de-pedidos-ecommerce/`.
+**Aplicação publicada:**
+<https://educoppi.github.io/atividade-gestao-de-pedidos-ecommerce/>
+
+A versão publicada usa a API simulada: os dados ficam no navegador de quem acessa.
 
 ## Tecnologias
 
